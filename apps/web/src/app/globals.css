@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Tons quentes carvão — Claude dark */
+    --background: 30 8% 11%;
+    --foreground: 34 18% 88%;
+    --card: 30 7% 14%;
+    --card-foreground: 34 18% 88%;
+    --primary: 34 18% 88%;
+    --primary-foreground: 30 8% 11%;
+    --muted: 30 6% 18%;
+    --muted-foreground: 30 5% 50%;
+    --border: 30 6% 20%;
+    --input: 30 6% 18%;
+    --ring: 34 18% 60%;
+    --radius: 0.75rem;
+    --user-bubble: 30 6% 20%;
+    --user-bubble-fg: 34 18% 90%;
+    --sidebar-bg: 30 8% 9%;
+    --sidebar-border: 30 6% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Scrollbar fina e discreta */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.4);
+}

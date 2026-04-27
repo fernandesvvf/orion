@@ -1,0 +1,47 @@
+# ─── Segredos e credenciais (NUNCA commitar) ──────────────────────────────────
+.env
+.env.local
+.env.*.local
+apps/**/.env
+apps/**/.env.local
+apps/web/.env.local
+cookies.txt
+
+# ─── LangGraph API (runtime local) ────────────────────────────────────────────
+.langgraph_api
+
+# ─── Dependências ─────────────────────────────────────────────────────────────
+node_modules/
+apps/*/node_modules/
+packages/*/node_modules/
+
+# ─── Build output ─────────────────────────────────────────────────────────────
+dist/
+.next/
+build/
+*.tsbuildinfo
+
+# ─── Playwright / E2E test results ────────────────────────────────────────────
+test-results/
+apps/web/test-results/
+
+# ─── IDE e ferramentas ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Turbo cache (build temp) ────────────────────────────────────────────────
+.turbo/
+**/.turbo/
+
+# ─── Next.js auto-generated ──────────────────────────────────────────────────
+next-env.d.ts
+apps/web/next-env.d.ts
+
+# ─── Claude configs locais (não commitar) ─────────────────────────────────────
+.claude/settings.local.json
+CLAUDE.md

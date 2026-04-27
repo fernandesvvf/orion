@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "orion": "./apps/api/src/agent/factory.ts:graph"
+  },
+  "env": ".env"
+}
