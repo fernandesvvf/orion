@@ -42,6 +42,9 @@ Thumbs.db
 next-env.d.ts
 apps/web/next-env.d.ts
 
+# ─── Roadmap local (não subir para GitHub) ───────────────────────────────────
+ROADMAP.md
+
 # ─── Claude configs locais (não commitar) ─────────────────────────────────────
 .claude/settings.local.json
 CLAUDE.md
